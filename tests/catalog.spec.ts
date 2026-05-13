@@ -48,4 +48,19 @@ test.describe('Catalog, search and filters', () => {
     await homePage.searchFor(negativeSearchTerm);
     await expect(homePage.noResultsMessage).toBeVisible();
   });
+
+  test('restores the catalog after resetting a no-results search', async ({ page }) => {
+    const homePage = new HomePage(page);
+
+    await homePage.open();
+    await homePage.searchFor(negativeSearchTerm);
+    await expect(homePage.noResultsMessage).toBeVisible();
+
+    await homePage.resetSearch();
+    await expect(homePage.searchField).toHaveValue('');
+    await expect(homePage.noResultsMessage).toHaveCount(0);
+    await expect
+      .poll(async () => homePage.getVisibleProductNames())
+      .toContain(catalogProducts.featured);
+  });
 });
