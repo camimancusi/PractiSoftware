@@ -1,0 +1,3 @@
+[    1614ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://api.practicesoftwaretesting.com/users/me:0
+[    1616ms] [ERROR] ERROR {message: Unauthorized} @ https://practicesoftwaretesting.com/chunk-TKC3W22G.js:6
+[    2346ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://api.practicesoftwaretesting.com/users/me:0

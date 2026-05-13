@@ -1,0 +1,348 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Iniciar sesión" [ref=e40]:
+              - link "Iniciar sesión" [ref=e41] [cursor=pointer]:
+                - /url: /auth/login
+            - menuitem "cart" [ref=e42]:
+              - link "cart" [ref=e43] [cursor=pointer]:
+                - /url: /checkout
+                - img [ref=e45]
+                - generic [ref=e47]: "1"
+          - button "Select language" [ref=e49] [cursor=pointer]:
+            - img [ref=e51]
+            - text: ES
+  - generic [ref=e54]:
+    - generic [ref=e55]:
+      - paragraph [ref=e56]:
+        - img "Banner" [ref=e57]
+      - separator [ref=e58]
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - heading "Ordenar" [level=4] [ref=e61]:
+          - img [ref=e63]
+          - text: Ordenar
+        - separator [ref=e65]
+        - combobox "sort" [ref=e68]:
+          - option [selected]
+          - option "Nombre (A - Z)"
+          - option "Nombre (Z - A)"
+          - option "Precio (Alto - Bajo)"
+          - option "Precio (Bajo - Alto)"
+          - option "Calificación CO₂ (A - E)"
+          - option "Calificación CO₂ (E - A)"
+        - heading "Rango de precios" [level=4] [ref=e69]:
+          - img [ref=e71]
+          - text: Rango de precios
+        - separator [ref=e73]
+        - generic "ngx-slider" [ref=e75]:
+          - slider "ngx-slider" [ref=e80] [cursor=pointer]
+          - slider "ngx-slider-max" [ref=e81] [cursor=pointer]
+          - generic [ref=e82]: "0"
+          - generic [ref=e83]: "200"
+          - generic [ref=e84]: "1"
+          - generic [ref=e85]: "100"
+        - heading "Buscar" [level=4] [ref=e87]:
+          - img [ref=e89]
+          - text: Buscar
+        - separator [ref=e91]
+        - generic [ref=e93]:
+          - generic [ref=e94]: Buscar
+          - textbox "Buscar" [ref=e95]
+          - button "X" [ref=e96] [cursor=pointer]
+          - button "Buscar" [ref=e97] [cursor=pointer]
+        - heading "Filtros" [level=4] [ref=e98]:
+          - img [ref=e100]
+          - text: Filtros
+        - separator [ref=e102]
+        - heading "Por categoría:" [level=4] [ref=e103]
+        - group "Categorías" [ref=e176]:
+          - generic [ref=e104]: Categorías
+          - generic [ref=e177]:
+            - generic [ref=e178]:
+              - checkbox "Hand Tools" [ref=e179]
+              - text: Hand Tools
+            - list [ref=e180]:
+              - group "Categorías" [ref=e181]:
+                - generic [ref=e182]: Categorías
+                - generic [ref=e184]:
+                  - checkbox "Hammer" [ref=e185]
+                  - text: Hammer
+                - generic [ref=e187]:
+                  - checkbox "Hand Saw" [ref=e188]
+                  - text: Hand Saw
+                - generic [ref=e190]:
+                  - checkbox "Wrench" [ref=e191]
+                  - text: Wrench
+                - generic [ref=e193]:
+                  - checkbox "Screwdriver" [ref=e194]
+                  - text: Screwdriver
+                - generic [ref=e196]:
+                  - checkbox "Pliers" [ref=e197]
+                  - text: Pliers
+                - generic [ref=e199]:
+                  - checkbox "Chisels" [ref=e200]
+                  - text: Chisels
+                - generic [ref=e202]:
+                  - checkbox "Measures" [ref=e203]
+                  - text: Measures
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - checkbox "Power Tools" [ref=e206]
+              - text: Power Tools
+            - list [ref=e207]:
+              - group "Categorías" [ref=e208]:
+                - generic [ref=e209]: Categorías
+                - generic [ref=e211]:
+                  - checkbox "Grinder" [ref=e212]
+                  - text: Grinder
+                - generic [ref=e214]:
+                  - checkbox "Sander" [ref=e215]
+                  - text: Sander
+                - generic [ref=e217]:
+                  - checkbox "Saw" [ref=e218]
+                  - text: Saw
+                - generic [ref=e220]:
+                  - checkbox "Drill" [ref=e221]
+                  - text: Drill
+          - generic [ref=e222]:
+            - generic [ref=e223]:
+              - checkbox "Other" [ref=e224]
+              - text: Other
+            - list [ref=e225]:
+              - group "Categorías" [ref=e226]:
+                - generic [ref=e227]: Categorías
+                - generic [ref=e229]:
+                  - checkbox "Tool Belts" [ref=e230]
+                  - text: Tool Belts
+                - generic [ref=e232]:
+                  - checkbox "Storage Solutions" [ref=e233]
+                  - text: Storage Solutions
+                - generic [ref=e235]:
+                  - checkbox "Workbench" [ref=e236]
+                  - text: Workbench
+                - generic [ref=e238]:
+                  - checkbox "Safety Gear" [ref=e239]
+                  - text: Safety Gear
+                - generic [ref=e241]:
+                  - checkbox "Fasteners" [ref=e242]
+                  - text: Fasteners
+        - heading "Por marca:" [level=4] [ref=e106]
+        - group "Marcas" [ref=e243]:
+          - generic [ref=e107]: Marcas
+          - generic [ref=e245]:
+            - checkbox "ForgeFlex Tools" [ref=e246]
+            - text: ForgeFlex Tools
+          - generic [ref=e248]:
+            - checkbox "MightyCraft Hardware" [ref=e249]
+            - text: MightyCraft Hardware
+        - heading "Sostenibilidad:" [level=4] [ref=e109]
+        - group "Productos Ecológicos" [ref=e110]:
+          - generic [ref=e111]: Productos Ecológicos
+          - generic [ref=e113]:
+            - checkbox "Mostrar solo productos ecológicos" [ref=e114]
+            - text: Mostrar solo productos ecológicos
+      - generic [ref=e115]:
+        - generic [ref=e250]:
+          - 'link "Sledgehammer Comparar Sledgehammer CO₂: A B C D E $17.75" [ref=e251] [cursor=pointer]':
+            - /url: /product/01KQCW2R2K0EJ30P7XWK1X97CP
+            - generic [ref=e252]:
+              - img "Sledgehammer" [ref=e253]
+              - button "Comparar" [ref=e254]:
+                - img [ref=e256]
+            - generic [ref=e258]:
+              - heading "Sledgehammer" [level=5] [ref=e259]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e260]:
+                - text: "CO₂:"
+                - generic [ref=e261]: A
+                - generic [ref=e262]: B
+                - generic [ref=e263]: C
+                - generic [ref=e264]: D
+                - generic [ref=e265]: E
+            - generic [ref=e267]: $17.75
+          - 'link "Claw Hammer with Fiberglass Handle Comparar Claw Hammer with Fiberglass Handle CO₂: A B C D E $20.14" [ref=e268] [cursor=pointer]':
+            - /url: /product/01KQCW2R2MWP5K4GQD6JRJ9XH4
+            - generic [ref=e269]:
+              - img "Claw Hammer with Fiberglass Handle" [ref=e270]
+              - button "Comparar" [ref=e271]:
+                - img [ref=e273]
+            - generic [ref=e275]:
+              - heading "Claw Hammer with Fiberglass Handle" [level=5] [ref=e276]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e277]:
+                - text: "CO₂:"
+                - generic [ref=e278]: A
+                - generic [ref=e279]: B
+                - generic [ref=e280]: C
+                - generic [ref=e281]: D
+                - generic [ref=e282]: E
+            - generic [ref=e284]: $20.14
+          - 'link "Court Hammer Comparar Court Hammer CO₂: A B C D E $18.63" [ref=e285] [cursor=pointer]':
+            - /url: /product/01KQCW2R2P4QFDFC3EHRZ90AV2
+            - generic [ref=e286]:
+              - img "Court Hammer" [ref=e287]
+              - button "Comparar" [ref=e288]:
+                - img [ref=e290]
+            - generic [ref=e292]:
+              - heading "Court Hammer" [level=5] [ref=e293]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e294]:
+                - text: "CO₂:"
+                - generic [ref=e295]: A
+                - generic [ref=e296]: B
+                - generic [ref=e297]: C
+                - generic [ref=e298]: D
+                - generic [ref=e299]: E
+            - generic [ref=e301]: $18.63
+          - 'link "Wood Saw ECO Comparar Wood Saw CO₂: A B C D E $12.18" [ref=e302] [cursor=pointer]':
+            - /url: /product/01KQCW2R2RR8YJZCM9ET2PYX1F
+            - generic [ref=e303]:
+              - img "Wood Saw" [ref=e304]
+              - generic [ref=e305]:
+                - img [ref=e307]
+                - text: ECO
+              - button "Comparar" [ref=e309]:
+                - img [ref=e311]
+            - generic [ref=e313]:
+              - heading "Wood Saw" [level=5] [ref=e314]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e315]:
+                - text: "CO₂:"
+                - generic [ref=e316]: A
+                - generic [ref=e317]: B
+                - generic [ref=e318]: C
+                - generic [ref=e319]: D
+                - generic [ref=e320]: E
+            - generic [ref=e322]: $12.18
+          - 'link "Adjustable Wrench Comparar Adjustable Wrench CO₂: A B C D E $20.33" [ref=e323] [cursor=pointer]':
+            - /url: /product/01KQCW2R2S1FYH6DCPPZPWYAPF
+            - generic [ref=e324]:
+              - img "Adjustable Wrench" [ref=e325]
+              - button "Comparar" [ref=e326]:
+                - img [ref=e328]
+            - generic [ref=e330]:
+              - heading "Adjustable Wrench" [level=5] [ref=e331]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e332]:
+                - text: "CO₂:"
+                - generic [ref=e333]: A
+                - generic [ref=e334]: B
+                - generic [ref=e335]: C
+                - generic [ref=e336]: D
+                - generic [ref=e337]: E
+            - generic [ref=e339]: $20.33
+          - 'link "Angled Spanner Comparar Angled Spanner CO₂: A B C D E $14.14" [ref=e340] [cursor=pointer]':
+            - /url: /product/01KQCW2R2VZ6DDEFRYC29A2XYG
+            - generic [ref=e341]:
+              - img "Angled Spanner" [ref=e342]
+              - button "Comparar" [ref=e343]:
+                - img [ref=e345]
+            - generic [ref=e347]:
+              - heading "Angled Spanner" [level=5] [ref=e348]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e349]:
+                - text: "CO₂:"
+                - generic [ref=e350]: A
+                - generic [ref=e351]: B
+                - generic [ref=e352]: C
+                - generic [ref=e353]: D
+                - generic [ref=e354]: E
+            - generic [ref=e356]: $14.14
+          - 'link "Open-end Spanners (Set) Comparar Open-end Spanners (Set) CO₂: A B C D E $38.51" [ref=e357] [cursor=pointer]':
+            - /url: /product/01KQCW2R2WP5S678E09SMBM0PP
+            - generic [ref=e358]:
+              - img "Open-end Spanners (Set)" [ref=e359]
+              - button "Comparar" [ref=e360]:
+                - img [ref=e362]
+            - generic [ref=e364]:
+              - heading "Open-end Spanners (Set)" [level=5] [ref=e365]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e366]:
+                - text: "CO₂:"
+                - generic [ref=e367]: A
+                - generic [ref=e368]: B
+                - generic [ref=e369]: C
+                - generic [ref=e370]: D
+                - generic [ref=e371]: E
+            - generic [ref=e373]: $38.51
+          - 'link "Phillips Screwdriver Comparar Phillips Screwdriver CO₂: A B C D E $4.92" [ref=e374] [cursor=pointer]':
+            - /url: /product/01KQCW2R2Y4S284ZTAWXNQB5RT
+            - generic [ref=e375]:
+              - img "Phillips Screwdriver" [ref=e376]
+              - button "Comparar" [ref=e377]:
+                - img [ref=e379]
+            - generic [ref=e381]:
+              - heading "Phillips Screwdriver" [level=5] [ref=e382]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e383]:
+                - text: "CO₂:"
+                - generic [ref=e384]: A
+                - generic [ref=e385]: B
+                - generic [ref=e386]: C
+                - generic [ref=e387]: D
+                - generic [ref=e388]: E
+            - generic [ref=e390]: $4.92
+          - 'link "Mini Screwdriver Comparar Mini Screwdriver CO₂: A B C D E $13.96" [ref=e391] [cursor=pointer]':
+            - /url: /product/01KQCW2R3048NVEC421YP5PR3Q
+            - generic [ref=e392]:
+              - img "Mini Screwdriver" [ref=e393]
+              - button "Comparar" [ref=e394]:
+                - img [ref=e396]
+            - generic [ref=e398]:
+              - heading "Mini Screwdriver" [level=5] [ref=e399]
+              - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e400]:
+                - text: "CO₂:"
+                - generic [ref=e401]: A
+                - generic [ref=e402]: B
+                - generic [ref=e403]: C
+                - generic [ref=e404]: D
+                - generic [ref=e405]: E
+            - generic [ref=e407]: $13.96
+        - navigation [ref=e410]:
+          - list [ref=e411]:
+            - listitem [ref=e412]:
+              - button "Previous" [ref=e413] [cursor=pointer]: «
+            - listitem [ref=e414]:
+              - button "Page-1" [ref=e415] [cursor=pointer]: "1"
+            - listitem [ref=e416]:
+              - button "Page-2" [ref=e417] [cursor=pointer]: "2"
+            - listitem [ref=e418]:
+              - button "Page-3" [ref=e419] [cursor=pointer]: "3"
+            - listitem [ref=e420]:
+              - button "Page-4" [ref=e421] [cursor=pointer]: "4"
+            - listitem [ref=e422]:
+              - button "Page-5" [ref=e423] [cursor=pointer]: "5"
+            - listitem [ref=e424]:
+              - button "Next" [ref=e425] [cursor=pointer]: »
+  - paragraph [ref=e167]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e168] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e169] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e170] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e171] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e173] [cursor=pointer]:
+    - img [ref=e174]

@@ -1,0 +1,73 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Iniciar sesión" [ref=e40]:
+              - link "Iniciar sesión" [active] [ref=e41] [cursor=pointer]:
+                - /url: /auth/login
+          - button "Select language" [ref=e43] [cursor=pointer]:
+            - img [ref=e45]
+            - text: ES
+  - generic [ref=e370]:
+    - heading "Iniciar sesión" [level=3] [ref=e371]
+    - button "Sign in with Google" [ref=e373] [cursor=pointer]
+    - generic "Alternative login methods" [ref=e374]: o usar
+    - generic [ref=e375]:
+      - generic [ref=e376]:
+        - generic [ref=e377]: Dirección de correo electrónico *
+        - textbox "Dirección de correo electrónico *" [ref=e378]:
+          - /placeholder: Tu correo electrónico
+      - generic [ref=e379]:
+        - generic [ref=e380]: Contraseña *
+        - generic [ref=e382]:
+          - textbox "Contraseña *" [ref=e383]:
+            - /placeholder: Tu contraseña
+          - button [ref=e385] [cursor=pointer]:
+            - img [ref=e387]
+      - button "Login" [ref=e390] [cursor=pointer]: Iniciar sesión
+    - paragraph [ref=e392]:
+      - text: ¿Aún no tienes una cuenta?
+      - link "Register your account" [ref=e393] [cursor=pointer]:
+        - /url: /auth/register
+        - text: Registra tu cuenta
+      - link "Forgot your Password?" [ref=e394] [cursor=pointer]:
+        - /url: /auth/forgot-password
+        - text: ¿Olvidaste tu contraseña?
+  - paragraph [ref=e358]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e359] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e360] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e361] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e362] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e364] [cursor=pointer]:
+    - img [ref=e365]

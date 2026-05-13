@@ -1,0 +1,148 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Jane Doe" [ref=e365]:
+              - button "Jane Doe" [ref=e366] [cursor=pointer]
+          - button "Select language" [ref=e41] [cursor=pointer]:
+            - img [ref=e43]
+            - text: ES
+  - generic [ref=e367]:
+    - generic [ref=e368]:
+      - figure "Foto por Helinton Fantin en Unsplash." [ref=e370]:
+        - img "Combination Pliers" [ref=e372]
+        - generic [ref=e373]:
+          - text: Foto por
+          - link "Helinton Fantin" [ref=e374] [cursor=pointer]:
+            - /url: https://unsplash.com/@fantin
+          - text: en
+          - link "Unsplash" [ref=e375] [cursor=pointer]:
+            - /url: https://unsplash.com/photos/W8BNwvOvW4M
+          - text: .
+      - generic [ref=e376]:
+        - heading "Combination Pliers" [level=1] [ref=e377]
+        - paragraph [ref=e378]:
+          - generic "category" [ref=e379]: Pliers
+          - generic "brand" [ref=e380]: ForgeFlex Tools
+        - generic [ref=e382]: $14.15
+        - generic "A = más respetuoso con el medio ambiente, E = mayor impacto ambiental" [ref=e383]:
+          - text: "CO₂:"
+          - generic [ref=e384]: A
+          - generic [ref=e385]: B
+          - generic [ref=e386]: C
+          - generic [ref=e387]: D
+          - generic [ref=e388]: E
+        - paragraph [ref=e389]: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.
+        - generic [ref=e390]:
+          - button "Disminuir cantidad" [ref=e391] [cursor=pointer]:
+            - img [ref=e393]
+          - generic [ref=e395]: Quantity
+          - spinbutton "Quantity" [ref=e396]: "1"
+          - button "Aumentar cantidad" [ref=e397] [cursor=pointer]:
+            - img [ref=e399]
+        - generic [ref=e401]:
+          - button "Añadir al carrito" [active] [ref=e402] [cursor=pointer]:
+            - img [ref=e404]
+            - text: Añadir al carrito
+          - button "Añadir a favoritos" [ref=e406] [cursor=pointer]:
+            - img [ref=e408]
+            - text: Añadir a favoritos
+          - button "Comparar" [ref=e410] [cursor=pointer]:
+            - img [ref=e412]
+            - text: Comparar
+    - generic [ref=e415]:
+      - heading "Especificaciones" [level=3] [ref=e416]
+      - table [ref=e417]:
+        - rowgroup [ref=e418]:
+          - row "Handle Material Bi-component" [ref=e419]:
+            - cell "Handle Material" [ref=e420]
+            - cell "Bi-component" [ref=e421]
+          - row "Length 200mm" [ref=e422]:
+            - cell "Length" [ref=e423]
+            - cell "200mm" [ref=e424]
+          - row "Material Chrome Vanadium Steel" [ref=e425]:
+            - cell "Material" [ref=e426]
+            - cell "Chrome Vanadium Steel" [ref=e427]
+          - row "Warranty 2years" [ref=e428]:
+            - cell "Warranty" [ref=e429]
+            - cell "2years" [ref=e430]
+          - row "Weight 340g" [ref=e431]:
+            - cell "Weight" [ref=e432]
+            - cell "340g" [ref=e433]
+    - separator [ref=e434]
+    - generic [ref=e435]:
+      - heading "Productos relacionados" [level=2] [ref=e436]
+      - generic [ref=e438]:
+        - link "Pliers Pliers Más información" [ref=e439] [cursor=pointer]:
+          - /url: /product/01KQCW2R1YXTV2QTC8RT7ZYTY2
+          - img "Pliers" [ref=e441]
+          - generic [ref=e442]:
+            - heading "Pliers" [level=5] [ref=e443]
+            - link "Más información" [ref=e444]:
+              - /url: "#"
+        - link "Intelligent Marble Hat Intelligent Marble Hat Más información" [ref=e445] [cursor=pointer]:
+          - /url: /product/01kqcx6kf82rdhftayyejkcebf
+          - img "Intelligent Marble Hat" [ref=e447]
+          - generic [ref=e448]:
+            - heading "Intelligent Marble Hat" [level=5] [ref=e449]
+            - link "Más información" [ref=e450]:
+              - /url: "#"
+        - link "Bolt Cutters Bolt Cutters Más información" [ref=e451] [cursor=pointer]:
+          - /url: /product/01KQCW2R20AHAB14PKWEPYG016
+          - img "Bolt Cutters" [ref=e453]
+          - generic [ref=e454]:
+            - heading "Bolt Cutters" [level=5] [ref=e455]
+            - link "Más información" [ref=e456]:
+              - /url: "#"
+        - link "Long Nose Pliers Long Nose Pliers Más información" [ref=e457] [cursor=pointer]:
+          - /url: /product/01KQCW2R226NHNPFRZ8KEVBSV3
+          - img "Long Nose Pliers" [ref=e459]
+          - generic [ref=e460]:
+            - heading "Long Nose Pliers" [level=5] [ref=e461]
+            - link "Más información" [ref=e462]:
+              - /url: "#"
+        - link "Slip Joint Pliers Slip Joint Pliers Más información" [ref=e463] [cursor=pointer]:
+          - /url: /product/01KQCW2R2495B3E0RFXW0EZFYZ
+          - img "Slip Joint Pliers" [ref=e465]
+          - generic [ref=e466]:
+            - heading "Slip Joint Pliers" [level=5] [ref=e467]
+            - link "Más información" [ref=e468]:
+              - /url: "#"
+  - paragraph [ref=e356]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e357] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e358] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e359] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e360] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e362] [cursor=pointer]:
+    - img [ref=e363]

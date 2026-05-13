@@ -1,0 +1,117 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Iniciar sesión" [ref=e40]:
+              - link "Iniciar sesión" [ref=e41] [cursor=pointer]:
+                - /url: /auth/login
+            - menuitem "cart" [ref=e42]:
+              - link "cart" [ref=e43] [cursor=pointer]:
+                - /url: /checkout
+                - img [ref=e45]
+                - generic [ref=e47]: "1"
+          - button "Select language" [ref=e49] [cursor=pointer]:
+            - img [ref=e51]
+            - text: ES
+  - generic [ref=e54]:
+    - generic [ref=e55]:
+      - paragraph [ref=e56]:
+        - img "Banner" [ref=e57]
+      - separator [ref=e58]
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - heading "Ordenar" [level=4] [ref=e61]:
+          - img [ref=e63]
+          - text: Ordenar
+        - separator [ref=e65]
+        - combobox "sort" [ref=e68]:
+          - option [selected]
+          - option "Nombre (A - Z)"
+          - option "Nombre (Z - A)"
+          - option "Precio (Alto - Bajo)"
+          - option "Precio (Bajo - Alto)"
+          - option "Calificación CO₂ (A - E)"
+          - option "Calificación CO₂ (E - A)"
+        - heading "Rango de precios" [level=4] [ref=e69]:
+          - img [ref=e71]
+          - text: Rango de precios
+        - separator [ref=e73]
+        - generic "ngx-slider" [ref=e75]:
+          - slider "ngx-slider" [ref=e80] [cursor=pointer]
+          - slider "ngx-slider-max" [ref=e81] [cursor=pointer]
+          - generic [ref=e82]: "0"
+          - generic [ref=e83]: "200"
+          - generic [ref=e84]: "1"
+          - generic [ref=e85]: "100"
+        - heading "Buscar" [level=4] [ref=e87]:
+          - img [ref=e89]
+          - text: Buscar
+        - separator [ref=e91]
+        - generic [ref=e93]:
+          - generic [ref=e94]: Buscar
+          - textbox "Buscar" [ref=e95]
+          - button "X" [ref=e96] [cursor=pointer]
+          - button "Buscar" [ref=e97] [cursor=pointer]
+        - heading "Filtros" [level=4] [ref=e98]:
+          - img [ref=e100]
+          - text: Filtros
+        - separator [ref=e102]
+        - heading "Por categoría:" [level=4] [ref=e103]
+        - group "Categorías":
+          - generic [ref=e104]: Categorías
+        - heading "Por marca:" [level=4] [ref=e106]
+        - group "Marcas":
+          - generic [ref=e107]: Marcas
+        - heading "Sostenibilidad:" [level=4] [ref=e109]
+        - group "Productos Ecológicos" [ref=e110]:
+          - generic [ref=e111]: Productos Ecológicos
+          - generic [ref=e113]:
+            - checkbox "Mostrar solo productos ecológicos" [ref=e114]
+            - text: Mostrar solo productos ecológicos
+      - generic [ref=e116]:
+        - heading [level=5] [ref=e120]
+        - heading [level=5] [ref=e126]
+        - heading [level=5] [ref=e132]
+        - heading [level=5] [ref=e138]
+        - heading [level=5] [ref=e144]
+        - heading [level=5] [ref=e150]
+        - heading [level=5] [ref=e156]
+        - heading [level=5] [ref=e162]
+  - paragraph [ref=e167]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e168] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e169] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e170] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e171] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e173] [cursor=pointer]:
+    - img [ref=e174]

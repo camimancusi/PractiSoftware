@@ -1,0 +1,186 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Jane Doe" [ref=e174]:
+              - button "Jane Doe" [ref=e175] [cursor=pointer]
+            - menuitem "cart" [ref=e40]:
+              - link "cart" [ref=e41] [cursor=pointer]:
+                - /url: /checkout
+                - img [ref=e43]
+                - generic [ref=e45]: "1"
+          - button "Select language" [ref=e47] [cursor=pointer]:
+            - img [ref=e49]
+            - text: ES
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - paragraph [ref=e54]:
+        - img "Banner" [ref=e55]
+      - separator [ref=e56]
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - heading "Ordenar" [level=4] [ref=e59]:
+          - img [ref=e61]
+          - text: Ordenar
+        - separator [ref=e63]
+        - combobox "sort" [ref=e66]:
+          - option [selected]
+          - option "Nombre (A - Z)"
+          - option "Nombre (Z - A)"
+          - option "Precio (Alto - Bajo)"
+          - option "Precio (Bajo - Alto)"
+          - option "Calificación CO₂ (A - E)"
+          - option "Calificación CO₂ (E - A)"
+        - heading "Rango de precios" [level=4] [ref=e67]:
+          - img [ref=e69]
+          - text: Rango de precios
+        - separator [ref=e71]
+        - generic "ngx-slider" [ref=e73]:
+          - slider "ngx-slider" [ref=e78] [cursor=pointer]
+          - slider "ngx-slider-max" [ref=e79] [cursor=pointer]
+          - generic [ref=e80]: "0"
+          - generic [ref=e81]: "200"
+          - generic [ref=e82]: "1"
+          - generic [ref=e83]: "100"
+        - heading "Buscar" [level=4] [ref=e85]:
+          - img [ref=e87]
+          - text: Buscar
+        - separator [ref=e89]
+        - generic [ref=e91]:
+          - generic [ref=e92]: Buscar
+          - textbox "Buscar" [ref=e93]
+          - button "X" [ref=e94] [cursor=pointer]
+          - button "Buscar" [active] [ref=e95] [cursor=pointer]
+        - heading "Filtros" [level=4] [ref=e96]:
+          - img [ref=e98]
+          - text: Filtros
+        - separator [ref=e100]
+        - heading "Por categoría:" [level=4] [ref=e101]
+        - group "Categorías" [ref=e176]:
+          - generic [ref=e102]: Categorías
+          - generic [ref=e177]:
+            - generic [ref=e178]:
+              - checkbox "Hand Tools" [ref=e179]
+              - text: Hand Tools
+            - list [ref=e180]:
+              - group "Categorías" [ref=e181]:
+                - generic [ref=e182]: Categorías
+                - generic [ref=e184]:
+                  - checkbox "Hammer" [ref=e185]
+                  - text: Hammer
+                - generic [ref=e187]:
+                  - checkbox "Hand Saw" [ref=e188]
+                  - text: Hand Saw
+                - generic [ref=e190]:
+                  - checkbox "Wrench" [ref=e191]
+                  - text: Wrench
+                - generic [ref=e193]:
+                  - checkbox "Screwdriver" [ref=e194]
+                  - text: Screwdriver
+                - generic [ref=e196]:
+                  - checkbox "Pliers" [ref=e197]
+                  - text: Pliers
+                - generic [ref=e199]:
+                  - checkbox "Chisels" [ref=e200]
+                  - text: Chisels
+                - generic [ref=e202]:
+                  - checkbox "Measures" [ref=e203]
+                  - text: Measures
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - checkbox "Power Tools" [ref=e206]
+              - text: Power Tools
+            - list [ref=e207]:
+              - group "Categorías" [ref=e208]:
+                - generic [ref=e209]: Categorías
+                - generic [ref=e211]:
+                  - checkbox "Grinder" [ref=e212]
+                  - text: Grinder
+                - generic [ref=e214]:
+                  - checkbox "Sander" [ref=e215]
+                  - text: Sander
+                - generic [ref=e217]:
+                  - checkbox "Saw" [ref=e218]
+                  - text: Saw
+                - generic [ref=e220]:
+                  - checkbox "Drill" [ref=e221]
+                  - text: Drill
+          - generic [ref=e222]:
+            - generic [ref=e223]:
+              - checkbox "Other" [ref=e224]
+              - text: Other
+            - list [ref=e225]:
+              - group "Categorías" [ref=e226]:
+                - generic [ref=e227]: Categorías
+                - generic [ref=e229]:
+                  - checkbox "Tool Belts" [ref=e230]
+                  - text: Tool Belts
+                - generic [ref=e232]:
+                  - checkbox "Storage Solutions" [ref=e233]
+                  - text: Storage Solutions
+                - generic [ref=e235]:
+                  - checkbox "Workbench" [ref=e236]
+                  - text: Workbench
+                - generic [ref=e238]:
+                  - checkbox "Safety Gear" [ref=e239]
+                  - text: Safety Gear
+                - generic [ref=e241]:
+                  - checkbox "Fasteners" [ref=e242]
+                  - text: Fasteners
+        - heading "Por marca:" [level=4] [ref=e104]
+        - group "Marcas" [ref=e243]:
+          - generic [ref=e105]: Marcas
+          - generic [ref=e245]:
+            - checkbox "ForgeFlex Tools" [ref=e246]
+            - text: ForgeFlex Tools
+          - generic [ref=e248]:
+            - checkbox "MightyCraft Hardware" [ref=e249]
+            - text: MightyCraft Hardware
+        - heading "Sostenibilidad:" [level=4] [ref=e107]
+        - group "Productos Ecológicos" [ref=e108]:
+          - generic [ref=e109]: Productos Ecológicos
+          - generic [ref=e111]:
+            - checkbox "Mostrar solo productos ecológicos" [ref=e112]
+            - text: Mostrar solo productos ecológicos
+      - generic [ref=e113]:
+        - 'heading "Searched for: zzzzzz-no-product" [level=3] [ref=e422]'
+        - paragraph [ref=e423]: 0 productos encontrados para 'zzzzzz-no-product'
+        - generic [ref=e424]: No se encontraron productos.
+  - paragraph [ref=e165]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e166] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e167] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e168] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e169] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e171] [cursor=pointer]:
+    - img [ref=e172]

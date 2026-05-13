@@ -1,0 +1,80 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Jane Doe" [ref=e91]:
+              - button "Jane Doe" [ref=e92] [cursor=pointer]
+            - menuitem "cart" [ref=e40]:
+              - link "cart" [ref=e41] [cursor=pointer]:
+                - /url: /checkout
+                - img [ref=e43]
+                - generic [ref=e45]: "1"
+          - button "Select language" [ref=e47] [cursor=pointer]:
+            - img [ref=e49]
+            - text: ES
+  - generic [ref=e55]:
+    - heading "Iniciar sesión" [level=3] [ref=e56]
+    - button "Sign in with Google" [ref=e58] [cursor=pointer]
+    - generic "Alternative login methods" [ref=e59]: o usar
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]: Dirección de correo electrónico *
+        - textbox "Dirección de correo electrónico *" [ref=e63]:
+          - /placeholder: Tu correo electrónico
+          - text: customer@practicesoftwaretesting.com
+      - generic [ref=e64]:
+        - generic [ref=e65]: Contraseña *
+        - generic [ref=e67]:
+          - textbox "Contraseña *" [ref=e68]:
+            - /placeholder: Tu contraseña
+            - text: wrongpass
+          - button [ref=e70] [cursor=pointer]:
+            - img [ref=e72]
+      - button "Login" [active] [ref=e75] [cursor=pointer]: Iniciar sesión
+    - paragraph [ref=e77]:
+      - text: ¿Aún no tienes una cuenta?
+      - link "Register your account" [ref=e78] [cursor=pointer]:
+        - /url: /auth/register
+        - text: Registra tu cuenta
+      - link "Forgot your Password?" [ref=e79] [cursor=pointer]:
+        - /url: /auth/forgot-password
+        - text: ¿Olvidaste tu contraseña?
+    - generic [ref=e94]: Invalid email or password
+  - paragraph [ref=e82]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e83] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e84] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e85] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e86] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e88] [cursor=pointer]:
+    - img [ref=e89]

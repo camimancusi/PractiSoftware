@@ -1,0 +1,94 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Jane Doe" [ref=e365]:
+              - button "Jane Doe" [ref=e366] [cursor=pointer]
+            - menuitem "cart" [ref=e469]:
+              - link "cart" [ref=e470] [cursor=pointer]:
+                - /url: /checkout
+                - img [ref=e472]
+                - generic [ref=e474]: "1"
+          - button "Select language" [ref=e41] [cursor=pointer]:
+            - img [ref=e43]
+            - text: ES
+  - generic [ref=e479]:
+    - list [ref=e481]:
+      - listitem [ref=e519]:
+        - generic [ref=e520] [cursor=pointer]:
+          - generic [ref=e521]: Carrito
+          - generic [ref=e522]: "1"
+      - listitem:
+        - generic:
+          - generic: Iniciar sesión
+          - generic: "2"
+      - listitem:
+        - generic:
+          - generic: Dirección de facturación
+          - generic: "3"
+      - listitem:
+        - generic:
+          - generic: Pago
+          - generic: "4"
+    - generic [ref=e528]:
+      - tablist [ref=e530]:
+        - listitem [ref=e531]:
+          - tab "Iniciar sesión" [ref=e532] [cursor=pointer]
+        - listitem [ref=e533]:
+          - tab "Continuar como invitado" [ref=e534] [cursor=pointer]
+      - tabpanel [ref=e536]:
+        - heading "Iniciar sesión" [level=3] [ref=e537]
+        - generic [ref=e538]:
+          - generic [ref=e539]:
+            - generic [ref=e540]: Dirección de correo electrónico *
+            - textbox "Dirección de correo electrónico *" [ref=e541]:
+              - /placeholder: Tu correo electrónico
+          - generic [ref=e542]:
+            - generic [ref=e543]: Contraseña *
+            - textbox "Contraseña *" [ref=e544]:
+              - /placeholder: Tu contraseña
+          - button "Iniciar sesión" [ref=e546] [cursor=pointer]
+          - paragraph [ref=e548]:
+            - text: ¿Aún no tienes una cuenta?
+            - link "Registra tu cuenta" [ref=e549] [cursor=pointer]:
+              - /url: /auth/register
+            - link "¿Olvidaste tu contraseña?" [ref=e550] [cursor=pointer]:
+              - /url: /auth/forgot-password
+  - paragraph [ref=e356]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e357] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e358] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e359] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e360] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e362] [cursor=pointer]:
+    - img [ref=e363]

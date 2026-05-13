@@ -1,0 +1,23 @@
+{
+  "name": "practi-software-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright E2E suite for practicesoftwaretesting.com",
+  "scripts": {
+    "pw:install": "playwright install chromium",
+    "pw:install:all": "playwright install chromium firefox webkit",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "test:e2e:firefox": "playwright test --project=firefox",
+    "test:e2e:webkit": "playwright test --project=webkit",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:smoke": "playwright test --grep @smoke",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.6.0",
+    "typescript": "^5.9.3"
+  }
+}

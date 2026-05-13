@@ -1,0 +1,50 @@
+[     837ms] [ERROR] [angularx-qrcode] Error generating QR Code: [angularx-qrcode] Field `qrdata` is empty, set 'allowEmptyString="true"' to overwrite this behaviour. @ https://practicesoftwaretesting.com/chunk-2J2TCCTJ.js:7
+[     932ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://practicesoftwaretesting.com/account/profile:0
+[     932ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://practicesoftwaretesting.com/account/profile:0
+[     932ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://practicesoftwaretesting.com/account/profile:0
+[    2610ms] [ERROR] Failed to load resource: the server responded with a status of 403 (Forbidden) @ https://api.practicesoftwaretesting.com/totp/setup:0
+[    2612ms] [ERROR] ERROR TypeError: Cannot read properties of undefined (reading 'totp_enabled')
+    at hr (https://practicesoftwaretesting.com/chunk-2J2TCCTJ.js:8:20084)
+    at jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:39700)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:48997)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at Km (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49775)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49167)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at qC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49953) @ https://practicesoftwaretesting.com/chunk-TKC3W22G.js:6
+[    2613ms] [ERROR] ERROR TypeError: Cannot read properties of undefined (reading 'totp_enabled')
+    at hr (https://practicesoftwaretesting.com/chunk-2J2TCCTJ.js:8:20084)
+    at jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:39700)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:48997)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at Km (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49775)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49167)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at qC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49953) @ https://practicesoftwaretesting.com/chunk-TKC3W22G.js:6
+[    2956ms] [ERROR] ERROR TypeError: Cannot read properties of undefined (reading 'totp_enabled')
+    at hr (https://practicesoftwaretesting.com/chunk-2J2TCCTJ.js:8:20084)
+    at jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:39700)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:48997)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at Km (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49775)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49167)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at qC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49953) @ https://practicesoftwaretesting.com/chunk-TKC3W22G.js:6
+[    2957ms] [ERROR] ERROR TypeError: Cannot read properties of undefined (reading 'totp_enabled')
+    at hr (https://practicesoftwaretesting.com/chunk-2J2TCCTJ.js:8:20084)
+    at jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:39700)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:48997)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at Km (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49775)
+    at zC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49167)
+    at nd (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:50165)
+    at Jm (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49997)
+    at qC (https://practicesoftwaretesting.com/chunk-TKC3W22G.js:7:49953) @ https://practicesoftwaretesting.com/chunk-TKC3W22G.js:6
+[    6711ms] [WARNING] The resource https://practicesoftwaretesting.com/assets/img/barn-2400x1600.avif was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://practicesoftwaretesting.com/account/profile:0

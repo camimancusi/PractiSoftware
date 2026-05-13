@@ -1,0 +1,125 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practicar Pruebas de Software - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+          - img [ref=e14]
+        - generic [ref=e32]:
+          - menubar "Main menu" [ref=e33]:
+            - menuitem "Inicio" [ref=e34]:
+              - link "Inicio" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - menuitem "Categorías" [ref=e36]:
+              - button "Categorías" [ref=e37] [cursor=pointer]
+            - menuitem "Contacto" [ref=e38]:
+              - link "Contacto" [ref=e39] [cursor=pointer]:
+                - /url: /contact
+            - menuitem "Jane Doe" [ref=e56]:
+              - button "Jane Doe" [ref=e57] [cursor=pointer]
+          - button "Select language" [ref=e41] [cursor=pointer]:
+            - img [ref=e43]
+            - text: ES
+  - generic [ref=e79]:
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - heading "Perfil" [level=1] [ref=e83]
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - generic [ref=e87]: Nombre
+              - textbox "Nombre" [ref=e89]: Jane
+            - generic [ref=e90]:
+              - generic [ref=e91]: Apellido
+              - textbox "Apellido" [ref=e93]: Doe
+            - generic [ref=e94]:
+              - generic [ref=e95]: Dirección de correo electrónico
+              - textbox "Dirección de correo electrónico" [ref=e97]: customer@practicesoftwaretesting.com
+            - generic [ref=e98]:
+              - generic [ref=e99]: Teléfono
+              - textbox "Teléfono" [ref=e101]
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - generic [ref=e104]: Calle
+              - textbox "Calle" [ref=e106]: Test street 98
+            - generic [ref=e107]:
+              - generic [ref=e108]: Código postal
+              - textbox "Código postal" [ref=e110]
+            - generic [ref=e111]:
+              - generic [ref=e112]: Ciudad
+              - textbox "Ciudad" [ref=e114]: Vienna
+            - generic [ref=e115]:
+              - generic [ref=e116]: Estado
+              - textbox "Estado" [ref=e118]
+            - generic [ref=e119]:
+              - generic [ref=e120]: País
+              - textbox "País" [ref=e122]: Austria
+        - button "Actualizar perfil" [ref=e125] [cursor=pointer]
+      - generic [ref=e126]:
+        - heading "Contraseña" [level=2] [ref=e128]
+        - generic [ref=e130]:
+          - generic [ref=e131]:
+            - generic [ref=e132]: Contraseña actual
+            - textbox "Contraseña actual" [ref=e134]
+          - generic [ref=e135]:
+            - generic [ref=e136]: Nueva contraseña
+            - generic [ref=e137]:
+              - generic [ref=e139]:
+                - textbox "Nueva contraseña" [ref=e140]:
+                  - /placeholder: Tu contraseña
+                - button [ref=e142] [cursor=pointer]:
+                  - img [ref=e144]
+              - generic [ref=e146]:
+                - text: "Your password must:"
+                - list [ref=e147]:
+                  - list [ref=e148]:
+                    - listitem [ref=e149]: Be at least 8 characters long
+                    - listitem [ref=e150]: Contain both uppercase and lowercase letters
+                    - listitem [ref=e151]: Include at least one number
+                    - listitem [ref=e152]: "Have at least one special symbol (e.g., @, #, $, etc.)"
+              - generic [ref=e153]:
+                - text: "Password strength:"
+                - generic [ref=e154]:
+                  - generic [ref=e155]: Weak
+                  - generic [ref=e156]: Moderate
+                  - generic [ref=e157]: Strong
+                  - generic [ref=e158]: Very Strong
+                  - generic [ref=e159]: Excellent
+          - generic [ref=e161]:
+            - generic [ref=e162]: Confirmar nueva contraseña
+            - generic [ref=e165]:
+              - textbox "Confirmar nueva contraseña" [ref=e166]:
+                - /placeholder: Tu contraseña
+              - button [ref=e168] [cursor=pointer]:
+                - img [ref=e170]
+        - button "Cambiar contraseña" [ref=e174] [cursor=pointer]
+    - generic [ref=e176]:
+      - heading "Configurar autenticación de dos factores" [level=2] [ref=e177]
+      - alert [ref=e178]:
+        - strong [ref=e179]: "Error:"
+        - text: "Access denied: If you want to configure TOTP, please create your own account."
+  - paragraph [ref=e47]:
+    - text: Esta es una aplicación DEMO (
+    - link "GitHub repo" [ref=e48] [cursor=pointer]:
+      - /url: https://github.com/testsmith-io/practice-software-testing
+    - text: ), utilizada para propósitos de formación en pruebas de software. |
+    - link "Privacy Policy" [ref=e49] [cursor=pointer]:
+      - /url: /privacy
+    - text: "| Banner photo by"
+    - link "Barn Images" [ref=e50] [cursor=pointer]:
+      - /url: https://unsplash.com/@barnimages
+    - text: "on"
+    - link "Unsplash" [ref=e51] [cursor=pointer]:
+      - /url: https://unsplash.com/photos/t5YUoHW6zRo
+    - text: .
+  - button "Open chat" [ref=e53] [cursor=pointer]:
+    - img [ref=e54]
